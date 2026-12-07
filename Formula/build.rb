@@ -33,7 +33,7 @@
 class Build < Formula
   desc "Bidirectional sync daemon for Interactor PM tasks/goals — works in any project"
   homepage "https://build.interactor.com"
-  version "1.9.0"
+  version "1.11.0"
 
   license "AGPL-3.0-or-later"
 
@@ -44,22 +44,22 @@ class Build < Formula
   on_macos do
     on_arm do
       url "https://build.interactor.com/api/v1/cli/asset?tag=cli%2Fv#{version}&file=ibuild-macos-arm64"
-      sha256 "633a70442710f91b4c6833db8058caf0d485b4322b0a1fbfa376e8566a063a92"
+      sha256 "189aa6db19e9714ffaf25f34c8deecbc17c7c8b6b73b12b666365d7b4e601a81"
     end
     on_intel do
       url "https://build.interactor.com/api/v1/cli/asset?tag=cli%2Fv#{version}&file=ibuild-macos-x64"
-      sha256 "22703145a3ad2d7a8b203be633cec1dcabc287f9736c948c7bebc65119e2d098"
+      sha256 "39870ffc7704346247b5b79390473e790a1772a525fdd6695773eb4ab7f4a5fc"
     end
   end
 
   on_linux do
     on_intel do
       url "https://build.interactor.com/api/v1/cli/asset?tag=cli%2Fv#{version}&file=ibuild-linux-x64"
-      sha256 "e9bd62ac34adb1c64cb575c33d48f5041826540717539856142ca547d514f306"
+      sha256 "b2e88e09be77f5616d7a82346358d47add68573a8a37ce6e6b2eab369cbe00df"
     end
     on_arm do
       url "https://build.interactor.com/api/v1/cli/asset?tag=cli%2Fv#{version}&file=ibuild-linux-arm64"
-      sha256 "de99922d95051466f9381a7a5cbb62d8b7603bb157e4384e3e6126ab04d4b3c1"
+      sha256 "7ebfa21ac84da6e18d1c99691a0508bb1ab0df97041c7c5ad90fc38b70f3d1c3"
     end
   end
 
